@@ -1,5 +1,5 @@
 # Proofs of Lower Bounds for Open Quantum Problem #40
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24580292.svg)](https://doi.org/10.5281/zenodo.24580292)
 > [**English**](#overview) | [**中文说明**](#中文说明)
 
 This repository contains rigorous mathematical proofs and self-contained exact symbolic verification scripts resolving the two minimal open cases of the lower bound conjecture in **Open Quantum Problem #40 (OQP #40)**:
